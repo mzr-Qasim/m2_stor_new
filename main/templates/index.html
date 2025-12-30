@@ -1,0 +1,291 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'assets/css/swiper.css' %}">
+    <link rel="stylesheet" href="{% static 'assets/css/main.css' %}">
+</head>
+
+<body>
+    <div class="site-wrapper" data-magic-cursor="show">
+        <header class="header">
+            <nav class="navbar navbar-expand-lg main-navbar">
+                <div class="container">
+                    <a class="navbar-brand" href=""><img class="site-logo"
+                            src="{% static '/assets/images/main-logo.svg' %}" alt=""></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">
+                        <span class="icon-hamburger"></span>
+                    </button>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link theme-links theme-links-animation"
+                                    href="#home">Home</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link theme-links theme-links-animation"
+                                    href="#about_us">About</a></li>
+                            <li class="nav-item"><a class="nav-link theme-links theme-links-animation"
+                                    href="#our_team">Solutions</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link theme-links theme-links-animation"
+                                    href="#pricing">Pricing</a></li>
+                            <li class="nav-item"><a class="nav-link theme-links theme-links-animation"
+                                    href="#contact_us">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight"
+                aria-labelledby="offcanvasRightLabel">
+                <div class="offcanvas-header">
+                    <a class="navbar-brand" href=""><img class="offcanvas-logo"
+                            src="{% static '/assets/images/main-logo.svg' %}" alt=""></a>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link theme-links" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link theme-links" href="#about_us">About</a></li>
+                        <li class="nav-item"><a class="nav-link theme-links" href="#our_team">Solutions</a></li>
+                        <li class="nav-item"><a class="nav-link theme-links" href="#pricing">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link theme-links" href="#contact_us">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </header><!-- /.header -->
+        <main class="main-content">
+            <section class="main-hero-section section-space" id="home">
+                <img src="{% static '/assets/images/main-hero-section.jpg' %}" alt="">
+                <div class="main-hero-content">
+                    <div class="container">
+                        <div class="main-hero-content-inner">
+                            <h1 class="main-hero-heading">We Are Digital Experts<span>Based in Los Angeles /
+                                    CA</span></h1>
+                            <p class="theme_para ">Lorem ipsum dolor sit amet, consectetur adipis.</p>
+                            <a href="#pricing" class="theme-button main_theme_button">get started</a>
+                        </div><!-- /.main-hero-content-inner -->
+                    </div><!-- /.container -->
+                </div><!-- /.main-hero-content -->
+            </section><!-- /.main-hero-section -->
+            <section class="about-us section-space-lg " id="about_us">
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-5">
+                            <div class="col-inner">
+                                <figure>
+                                    <img src="{% static '/assets/images/about-us.jpg' %}" loading="lazy" alt="">
+                                </figure>
+                            </div><!-- /.col-inner -->
+                        </div><!-- /.col-lg-6 -->
+                        <div class="col-lg-6 offset-lg-1">
+                            <div class="col-inner py-3">
+                                <div class="section_heading">
+                                    <h2><span>about us</span>We Create Digital Solutions, Products and Services.</h2>
+                                </div><!-- /.section_heading -->
+                                <p class="theme_para">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+                                    imperdiet libero id nisi euismod, sed porta est consectetur.</p>
+                                <p>Vestibulum auctor felis eget orci semper vestibulum. Pellentesque ultricies nibh
+                                    gravida, accumsan libero luctus, molestie nunc. In nibh ipsum, blandit id faucibus
+                                    ac, finibus vitae dui.</p>
+                                <a href="#contact_us" class="theme-button main_theme_button">contact us</a>
+                            </div><!-- /.col-inner -->
+                        </div><!-- /.col-lg-6 -->
+                    </div><!-- /.row -->
+                </div><!-- /.container -->
+            </section><!-- /.about-us -->
+            <section class="our_team section-space" id="our_team">
+                <div class="container">
+                    <div class="section_heading text_center section-space-sm">
+                        <h2><span>SOLUTIONS</span>Our Solutions</h2>
+                        <p class="theme_para">We are dedicated professionals committed to delivering the best results.
+                        </p>
+                    </div><!-- /.section_heading -->
+                    <div class="row">
+                        <div class="col-lg-4">
+                            <div class="col-inner">
+                                <div class="solution_card">
+                                        <h4 class="title">Services Backup</h4>
+                                        <p class="info">Helping businesses IT strategies aligned with their</p>
+                                        <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg"
+                                            xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+                                            viewBox="0 0 100 100" style="enable-background:new 0 0 100 100;"
+                                            xml:space="preserve">
+                                            <g>
+                                                <path d="M99.5,53.31c-0.32,1.44-0.52,2.91-0.98,4.31c-2.21,6.74-6.54,11.28-13.66,12.77c-1.37,0.29-2.81,0.27-4.22,0.35
+		c-0.83,0.05-1.67,0.01-2.54,0.01c-1.74,7.7-5.76,13.83-12.23,18.28c-4.97,3.42-10.52,5.07-16.55,5.04
+		c-13.81-0.05-25.95-10.2-28.39-23.33c-0.93,0-1.88,0.02-2.84,0c-2.41-0.05-4.86,0.13-7.23-0.22c-5.36-0.79-9.24-4.82-10.2-10.2
+		c-0.03-0.15-0.11-0.29-0.17-0.44c0-1.03,0-2.06,0-3.09c0.16-0.61,0.3-1.24,0.48-1.84c1.36-4.35,4.24-7.2,8.59-8.52
+		c0.67-0.2,0.86-0.41,0.76-1.1c-1.28-9.29,5.58-17.21,14.95-17.25c0.58,0,0.85-0.23,1.16-0.65c3.35-4.51,7.83-6.62,13.44-6.28
+		c0.51,0.03,0.74-0.11,0.95-0.56c3.93-8.32,10.56-12.97,19.57-14.39c11.36-1.79,21.5,5.57,23.14,16.95
+		c0.33,2.26,0.05,4.61,0.05,7.03c0.49,0.18,1.12,0.37,1.73,0.63c8.01,3.35,12.59,9.39,14,17.9c0.03,0.18,0.11,0.35,0.17,0.53
+		C99.5,50.6,99.5,51.95,99.5,53.31z M78.63,66.87c0.96,0,1.85,0.01,2.75,0c5.44-0.08,9.51-2.53,12.13-7.25
+		c5.71-10.3-0.69-23.69-12.38-26c-1.73-0.34-2.25-1.18-1.82-2.91c0.66-2.63,0.8-5.27,0.29-7.94c-1.18-6.17-6.38-11.57-12.18-12.59
+		C57.34,8.39,47.56,13.9,43.81,23.45c-0.67,1.7-1.22,2.01-3.02,1.67c-4.65-0.88-9.35,1.22-11.69,5.34
+		c-0.71,1.25-1.57,1.67-2.98,1.54c-7.95-0.75-14.03,6.96-11.54,14.56c0.72,2.2,0.07,3.15-2.24,3.27c-4.3,0.23-7.86,3.91-7.97,8.23
+		c-0.11,4.44,3.17,8.39,7.5,8.72c2.79,0.21,5.6,0.04,8.4,0.04c0.05,0,0.09-0.08,0.14-0.13c-0.83-16.72,11.94-29.82,27.13-30.78
+		c7.73-0.49,14.68,1.69,20.6,6.7C75.59,48.91,78.95,57.07,78.63,66.87z M49.54,39.73c-13.91,0-25.23,11.29-25.25,25.18
+		c-0.02,13.93,11.33,25.31,25.24,25.31c13.92,0,25.25-11.36,25.23-25.31C74.75,51,63.46,39.73,49.54,39.73z" />
+                                                <path d="M34.09,60.09c0.96-2.79,2.43-5.11,4.5-7.03c7.19-6.69,18.89-5.33,24.34,2.83c0.16,0.24,0.32,0.49,0.43,0.75
+		c0.37,0.86,0.1,1.78-0.66,2.31c-0.75,0.53-1.73,0.48-2.4-0.16c-0.27-0.26-0.48-0.6-0.7-0.92c-5.33-7.52-16.72-6.76-20.98,1.41
+		c-0.14,0.27-0.25,0.57-0.45,1.03c0.4-0.25,0.63-0.41,0.87-0.53c0.86-0.42,1.87-0.18,2.42,0.58c0.57,0.77,0.57,1.85-0.18,2.46
+		c-1.65,1.33-3.36,2.61-5.1,3.82c-0.81,0.56-1.81,0.27-2.48-0.59c-1.14-1.48-2.27-2.97-3.36-4.49c-0.71-0.98-0.56-2.08,0.31-2.75
+		c0.86-0.67,1.96-0.51,2.74,0.41C33.6,59.45,33.79,59.71,34.09,60.09z" />
+                                                <path d="M60.87,69.82c-0.18-0.03-0.22-0.04-0.24-0.03c-1.48,0.8-2.47,0.68-3.11-0.37c-0.61-0.99-0.27-1.97,1-2.93
+		c1.29-0.97,2.57-1.94,3.87-2.89c1.24-0.92,2.2-0.77,3.15,0.47c1.02,1.33,2.02,2.67,3.01,4.02c0.85,1.15,0.81,2.28-0.1,3
+		c-0.94,0.74-2.05,0.49-2.99-0.67c-0.12-0.15-0.24-0.29-0.44-0.53c-0.14,0.31-0.25,0.55-0.35,0.79c-2.37,5.71-6.56,9.3-12.68,10.23
+		c-6.4,0.97-11.62-1.34-15.57-6.48c-0.27-0.36-0.53-0.74-0.71-1.14c-0.38-0.83-0.09-1.8,0.64-2.31c0.76-0.54,1.82-0.47,2.47,0.22
+		c0.37,0.4,0.64,0.88,0.99,1.31c2.83,3.48,6.49,5.14,10.95,4.69C55.47,76.7,58.76,74.11,60.87,69.82z" />
+                                            </g>
+                                        </svg>
+
+                                        <a href="">Read More</a>
+                                </div><!-- /.solution_card -->
+                            </div><!-- /.col-inner -->
+                        </div><!-- /.col-lg-4 -->
+                        <div class="col-lg-4">
+                            <div class="col-inner">
+                                <div class="solution_card">
+                                        <h4 class="title">Services Backup</h4>
+                                        <p class="info">Helping businesses IT strategies aligned with their  dafsssssssssssssssss dsfafafafafafafafafafafafa sdfaaaaaaaaaaaaaa</p>
+                                        <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg"
+                                            xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+                                            viewBox="0 0 100 100" style="enable-background:new 0 0 100 100;"
+                                            xml:space="preserve">
+                                            <g>
+                                                <path d="M99.5,53.31c-0.32,1.44-0.52,2.91-0.98,4.31c-2.21,6.74-6.54,11.28-13.66,12.77c-1.37,0.29-2.81,0.27-4.22,0.35
+		c-0.83,0.05-1.67,0.01-2.54,0.01c-1.74,7.7-5.76,13.83-12.23,18.28c-4.97,3.42-10.52,5.07-16.55,5.04
+		c-13.81-0.05-25.95-10.2-28.39-23.33c-0.93,0-1.88,0.02-2.84,0c-2.41-0.05-4.86,0.13-7.23-0.22c-5.36-0.79-9.24-4.82-10.2-10.2
+		c-0.03-0.15-0.11-0.29-0.17-0.44c0-1.03,0-2.06,0-3.09c0.16-0.61,0.3-1.24,0.48-1.84c1.36-4.35,4.24-7.2,8.59-8.52
+		c0.67-0.2,0.86-0.41,0.76-1.1c-1.28-9.29,5.58-17.21,14.95-17.25c0.58,0,0.85-0.23,1.16-0.65c3.35-4.51,7.83-6.62,13.44-6.28
+		c0.51,0.03,0.74-0.11,0.95-0.56c3.93-8.32,10.56-12.97,19.57-14.39c11.36-1.79,21.5,5.57,23.14,16.95
+		c0.33,2.26,0.05,4.61,0.05,7.03c0.49,0.18,1.12,0.37,1.73,0.63c8.01,3.35,12.59,9.39,14,17.9c0.03,0.18,0.11,0.35,0.17,0.53
+		C99.5,50.6,99.5,51.95,99.5,53.31z M78.63,66.87c0.96,0,1.85,0.01,2.75,0c5.44-0.08,9.51-2.53,12.13-7.25
+		c5.71-10.3-0.69-23.69-12.38-26c-1.73-0.34-2.25-1.18-1.82-2.91c0.66-2.63,0.8-5.27,0.29-7.94c-1.18-6.17-6.38-11.57-12.18-12.59
+		C57.34,8.39,47.56,13.9,43.81,23.45c-0.67,1.7-1.22,2.01-3.02,1.67c-4.65-0.88-9.35,1.22-11.69,5.34
+		c-0.71,1.25-1.57,1.67-2.98,1.54c-7.95-0.75-14.03,6.96-11.54,14.56c0.72,2.2,0.07,3.15-2.24,3.27c-4.3,0.23-7.86,3.91-7.97,8.23
+		c-0.11,4.44,3.17,8.39,7.5,8.72c2.79,0.21,5.6,0.04,8.4,0.04c0.05,0,0.09-0.08,0.14-0.13c-0.83-16.72,11.94-29.82,27.13-30.78
+		c7.73-0.49,14.68,1.69,20.6,6.7C75.59,48.91,78.95,57.07,78.63,66.87z M49.54,39.73c-13.91,0-25.23,11.29-25.25,25.18
+		c-0.02,13.93,11.33,25.31,25.24,25.31c13.92,0,25.25-11.36,25.23-25.31C74.75,51,63.46,39.73,49.54,39.73z" />
+                                                <path d="M34.09,60.09c0.96-2.79,2.43-5.11,4.5-7.03c7.19-6.69,18.89-5.33,24.34,2.83c0.16,0.24,0.32,0.49,0.43,0.75
+		c0.37,0.86,0.1,1.78-0.66,2.31c-0.75,0.53-1.73,0.48-2.4-0.16c-0.27-0.26-0.48-0.6-0.7-0.92c-5.33-7.52-16.72-6.76-20.98,1.41
+		c-0.14,0.27-0.25,0.57-0.45,1.03c0.4-0.25,0.63-0.41,0.87-0.53c0.86-0.42,1.87-0.18,2.42,0.58c0.57,0.77,0.57,1.85-0.18,2.46
+		c-1.65,1.33-3.36,2.61-5.1,3.82c-0.81,0.56-1.81,0.27-2.48-0.59c-1.14-1.48-2.27-2.97-3.36-4.49c-0.71-0.98-0.56-2.08,0.31-2.75
+		c0.86-0.67,1.96-0.51,2.74,0.41C33.6,59.45,33.79,59.71,34.09,60.09z" />
+                                                <path d="M60.87,69.82c-0.18-0.03-0.22-0.04-0.24-0.03c-1.48,0.8-2.47,0.68-3.11-0.37c-0.61-0.99-0.27-1.97,1-2.93
+		c1.29-0.97,2.57-1.94,3.87-2.89c1.24-0.92,2.2-0.77,3.15,0.47c1.02,1.33,2.02,2.67,3.01,4.02c0.85,1.15,0.81,2.28-0.1,3
+		c-0.94,0.74-2.05,0.49-2.99-0.67c-0.12-0.15-0.24-0.29-0.44-0.53c-0.14,0.31-0.25,0.55-0.35,0.79c-2.37,5.71-6.56,9.3-12.68,10.23
+		c-6.4,0.97-11.62-1.34-15.57-6.48c-0.27-0.36-0.53-0.74-0.71-1.14c-0.38-0.83-0.09-1.8,0.64-2.31c0.76-0.54,1.82-0.47,2.47,0.22
+		c0.37,0.4,0.64,0.88,0.99,1.31c2.83,3.48,6.49,5.14,10.95,4.69C55.47,76.7,58.76,74.11,60.87,69.82z" />
+                                            </g>
+                                        </svg>
+
+                                        <a href="">Read More</a>
+                                </div><!-- /.solution_card -->
+                            </div><!-- /.col-inner -->
+                        </div><!-- /.col-lg-4 -->
+                    </div><!-- /.row -->
+                </div>
+    </div>
+    </div><!-- /.container -->
+    </section><!-- /.our_team -->
+    <section class="pricing section-space" id="pricing">
+        <div class="container">
+            {% for section in pricing_section %}
+            <div class="section_heading text_center section-space-sm">
+                <h2><span>{{section.section_title}}</span>{{section.section_subtitle}}</h2>
+                <p class="theme_para">{{section.section_paragraph}}</p>
+            </div><!-- /.section_heading -->
+            {% endfor %}
+            <div class="pricing_inner">
+                <div class="row g-4 g-lg-0">
+                    {% for plan in pricing_plans %}
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="col-inner">
+                            <div class="price-card {% if plan.recommended %}price-card-premium{% endif %}">
+                                <div class="card-head">
+                                    <h4>{{plan.plan}}</h4>
+                                </div><!-- /.card-head -->
+                                <div class="card-body" style="text-align: center;">
+                                    <h4><span>$</span>{{plan.price}}<span class="pkg_duration">{{plan.duration}}</span>
+                                    </h4>
+                                    <ul>
+                                        {% for feature in plan.features.all %}
+                                        <li>{{ feature.feature }}</li>
+                                        {% endfor %}
+                                    </ul>
+                                    <div class="card-footer">
+                                        <a href="#contact_us"
+                                            class="theme-button main_theme_button {% if not plan.recommended %}bg_theme_button{% endif %}">{{plan.link_button}}</a>
+                                    </div><!-- /.card-footer -->
+                                </div><!-- /.card-body -->
+                            </div><!-- /.price-card -->
+                        </div><!-- /.col-inner -->
+                    </div><!-- /.col-lg-4 -->
+                    {% endfor %}
+                </div><!-- /.row -->
+            </div><!-- /.pricing_inner -->
+        </div><!-- /.container -->
+    </section><!-- /.pricing -->
+    <section class="contact_us section-space" id="contact_us">
+        <img class="theme_bg" src="{% static '/assets/images/y.jpg' %}" loading="lazy" alt="">
+        <div class="contact_us_inner">
+            <div class="container">
+                <div class="section_heading text_center section-space-sm">
+                    <h2><span>CONTACT FORM</span>Send a Message</h2>
+                </div><!-- /.section_heading -->
+                <div class="row g-4">
+                    <div class="col-lg-5">
+                        <div class="col-inner">
+                            <figure>
+                                <img src="{% static '/assets/images/contact_us.jpg' %}" loading="lazy" alt="">
+                            </figure>
+                        </div><!-- /.col-inner -->
+                    </div><!-- /.col-lg-6 -->
+                    <div class="col-lg-6 offset-lg-1">
+                        <div class="col-inner">
+                            {% if messages %}
+                            {% for message in messages %}
+                            <div class="alert alert-{{message.tags}} alert-dismissible fade show" role="alert">
+                                {{ message }}
+                                <button type="button" class="btn-close" data-bs-dismiss="alert"
+                                    aria-label="Close"></button>
+                            </div>
+                            {% endfor %}
+                            {% endif %}
+                            <form method="POST" action="{% url 'contact' %}" autocomplete="off">
+                                {% csrf_token %}
+                                <div class="form-group mb-3">
+                                    <input type="text" name="name" class="form-control" placeholder="Your Name"
+                                        required>
+                                </div>
+                                <div class="form-group mb-3">
+                                    <input name="email" type="email" class="form-control" placeholder="Email Address"
+                                        required>
+                                </div>
+                                <div class="form-group">
+                                    <textarea name="message" class="form-control" rows="7" placeholder="Your Message"
+                                        required></textarea>
+                                </div>
+                                <button class="theme-button main_theme_button mt-4" type="submit">Send
+                                    Message</button>
+                            </form>
+                        </div><!-- /.col-inner -->
+                    </div><!-- /.col-lg-6 -->
+                </div><!-- /.row -->
+            </div><!-- /.container -->
+        </div><!-- /.contact_us_inner -->
+    </section><!-- /.contact_us -->
+    </main><!-- /.main-content -->
+    <footer class="footer"></footer><!-- /.footer -->
+
+    </div><!-- /.site-wrapper -->
+    <script src="{% static '/assets/js/swiper.js' %}"></script>
+    <script src="{% static '/assets/js/bootstrap.js' %}"></script>
+    <script src="{% static '/assets/js/main.js' %}"></script>
+</body>
+
+</html>
